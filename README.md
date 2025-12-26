@@ -4,7 +4,7 @@ A machine learning–based fraud detection web application that classifies finan
 
 ---
 
-##Features
+## Features
 
 Logistic Regression–based binary classification
 
@@ -16,7 +16,7 @@ Pre-trained ML pipeline integration
 
 ---
 
-##Tech Stack
+## Tech Stack
 
 Python
 
@@ -30,7 +30,7 @@ Joblib
 
 ---
 
-##Input Parameters
+## Input Parameters
 
 Transaction Type
 
@@ -46,7 +46,7 @@ Receiver New Balance
 
 ---
 
-##Model Details
+## Model Details
 
 Algorithm: Logistic Regression
 
@@ -58,6 +58,6 @@ Output:
 
 ---
 
-##Conclusion
+## Conclusion
 
 This project demonstrates the practical use of Logistic Regression for fraud detection and the deployment of machine learning models using Streamlit for real-time applications.
